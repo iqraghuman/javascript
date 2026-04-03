@@ -1,12 +1,49 @@
-// Create an object with dynamic keys for multiple years using a loop.
+               // Create an object with dynamic keys for multiple years using a loop.
+//let data = {};
 
-// Predict the output of nested destructuring with default values.
+//for (let year = 2020; year <= 2023; year++) {
+   // data[year] = `Data for ${year}`;
+//}
 
-// Explain why changing a nested property affects the original object when using the spread operator.
+//console.log(data);
 
-// Increment IDs in an array of objects without mutating the original array.
+             // Predict the output of nested destructuring with default values.
+             //const person = {
+  //name: "iqra",
+  //address: {
+    //city: "Kamoki"
+    // country property missing
+  //}
+//};
 
-// Explain the output when calling an object method via a variable reference (this context issue).
+// Nested destructuring with default value
+//const { 
+  //name, 
+  //address: { city, country = "Pakistan" } 
+//} = person;
+
+//console.log(name);
+//console.log(city);
+//console.log(country);
+
+                   // Explain why changing a nested property affects the original object when using the spread operator.
+
+                  // Increment IDs in an array of objects without mutating the original array.
+                 // const users = [
+  //{ id: 1, name: "iqra" },
+  //{ id: 2, name: "Abdullah" },
+  //{ id: 3, name: "Abdulrehman" }
+//];
+// Using map and spread operator to increment IDs
+//const updatedUsers = users.map(user => ({
+  //...user,
+ // id: user.id + 1
+//}));
+
+//console.log(updatedUsers);
+//console.log(users); // original array unchanged
+
+                     // Explain the output when calling an object method via a variable reference (this context issue).
 
 // Modify a function that destructures nested objects so it works even if some nested properties are missing.
 
